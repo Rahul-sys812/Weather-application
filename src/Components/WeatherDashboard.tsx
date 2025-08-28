@@ -110,14 +110,14 @@ export default function WeatherDashboard() {
 
     try {
       await emailjs.send(
-        "YOUR_SERVICE_ID", // replace with EmailJS service ID
-        "YOUR_TEMPLATE_ID", // replace with EmailJS template ID
+        "YOUR_SERVICE_ID", /
+        "YOUR_TEMPLATE_ID",
         {
-          from_name: contactName,
-          from_email: contactEmail,
-          message: contactMessage,
+          from_name: Rahul sharma,
+          from_email: prahulsharma200@gmail.com,
+          message: "hello from my project",
         },
-        "YOUR_USER_ID" // replace with EmailJS user ID
+        "YOUR_USER_ID" 
       );
       alert("Message sent successfully!");
       setContactName("");
